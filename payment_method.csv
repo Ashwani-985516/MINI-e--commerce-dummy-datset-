@@ -1,0 +1,5 @@
+Payment_Method,Orders,TotalSales,TotalProfit
+Credit Card,32,1916688.0,696388.0
+Bank Transfer,22,572942.0,224942.0
+Cash,20,418757.0,175257.0
+Debit Card,22,324327.0,159577.0

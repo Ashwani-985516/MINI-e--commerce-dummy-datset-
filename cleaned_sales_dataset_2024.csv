@@ -1,0 +1,97 @@
+Order_ID,Order_Date,Month,Quarter,Year,Region,State,City,Salesman_Name,Product_Category,Product_Name,Quantity,Unit_Price,Discount_Percent,Total_Amount,Cost_Price,Total_Cost,Profit,Profit_Percent,Customer_Type,Payment_Method
+1001,2024-01-05,January,Q1,2024,North,Punjab,Chandigarh,Raj Kumar,Electronics,Laptop,1,45000.0,5.0,42750.0,30000.0,30000.0,12750.0,29.82,Corporate,Credit Card
+1002,2024-01-08,January,Q1,2024,North,Haryana,Gurgaon,Priya Singh,Clothing,T-Shirt,20,500.0,10.0,9000.0,200.0,4000.0,5000.0,55.56,Retail,Debit Card
+1003,2024-01-12,January,Q1,2024,South,Maharashtra,Mumbai,Arjun Verma,Furniture,Chair,5,5000.0,8.0,23000.0,2500.0,12500.0,10500.0,45.65,Wholesale,Bank Transfer
+1004,2024-01-15,January,Q1,2024,East,West Bengal,Kolkata,Anjali Nair,Electronics,Mobile,8,25000.0,12.0,176000.0,15000.0,120000.0,56000.0,31.82,Corporate,Credit Card
+1005,2024-01-18,January,Q1,2024,West,Gujarat,Ahmedabad,Vikram Patel,Clothing,Jeans,15,800.0,5.0,11400.0,400.0,6000.0,5400.0,47.37,Retail,Cash
+1006,2024-01-22,January,Q1,2024,North,Delhi,New Delhi,Raj Kumar,Home Appliances,Microwave,3,8000.0,10.0,21600.0,4500.0,13500.0,8100.0,37.5,Retail,Credit Card
+1007,2024-01-25,January,Q1,2024,South,Karnataka,Bangalore,Priya Singh,Electronics,Tablet,6,30000.0,15.0,153000.0,18000.0,108000.0,45000.0,29.41,Corporate,Credit Card
+1008,2024-01-28,January,Q1,2024,East,Bihar,Patna,Arjun Verma,Furniture,Table,4,8000.0,0.0,32000.0,4500.0,18000.0,14000.0,43.75,Retail,Debit Card
+1009,2024-02-02,February,Q1,2024,West,Rajasthan,Jaipur,Anjali Nair,Clothing,Saree,25,1500.0,8.0,34500.0,800.0,20000.0,14500.0,42.03,Retail,Cash
+1010,2024-02-05,February,Q1,2024,North,Himachal,Shimla,Vikram Patel,Electronics,Headphones,12,3000.0,10.0,32400.0,1500.0,18000.0,14400.0,44.44,Retail,Credit Card
+1011,2024-02-08,February,Q1,2024,South,Tamil Nadu,Chennai,Raj Kumar,Home Appliances,Washing Machine,2,25000.0,12.0,44000.0,15000.0,30000.0,14000.0,31.82,Retail,Bank Transfer
+1012,2024-02-12,February,Q1,2024,East,Odisha,Bhubaneswar,Priya Singh,Furniture,Sofa,3,35000.0,5.0,99750.0,20000.0,60000.0,39750.0,39.88,Retail,Credit Card
+1013,2024-02-15,February,Q1,2024,West,Maharashtra,Pune,Arjun Verma,Electronics,Smart Watch,18,8000.0,15.0,122400.0,4000.0,72000.0,50400.0,41.3,Corporate,Credit Card
+1014,2024-02-18,February,Q1,2024,North,Uttar Pradesh,Lucknow,Anjali Nair,Clothing,Kurta,30,600.0,5.0,17100.0,250.0,7500.0,9600.0,56.14,Retail,Cash
+1015,2024-02-22,February,Q1,2024,South,Telangana,Hyderabad,Vikram Patel,Home Appliances,Refrigerator,1,35000.0,10.0,31500.0,20000.0,20000.0,11500.0,36.51,Retail,Bank Transfer
+1016,2024-02-25,February,Q1,2024,East,Jharkhand,Ranchi,Raj Kumar,Furniture,Bed,2,12000.0,0.0,24000.0,7000.0,14000.0,10000.0,41.67,Retail,Debit Card
+1017,2024-03-01,March,Q1,2024,West,Goa,Panaji,Priya Singh,Electronics,Camera,5,42000.0,12.0,184800.0,25000.0,125000.0,59800.0,32.36,Corporate,Credit Card
+1018,2024-03-05,March,Q1,2024,North,Uttarakhand,Dehradun,Arjun Verma,Clothing,Lehenga,12,3500.0,8.0,38640.0,1800.0,21600.0,17040.0,44.09,Retail,Credit Card
+1019,2024-03-08,March,Q1,2024,South,Andhra Pradesh,Vizag,Anjali Nair,Home Appliances,AC,2,42000.0,15.0,71400.0,25000.0,50000.0,21400.0,29.97,Retail,Bank Transfer
+1020,2024-03-12,March,Q1,2024,East,Assam,Guwahati,Vikram Patel,Furniture,Dining Table,3,18000.0,5.0,51300.0,10000.0,30000.0,21300.0,41.51,Retail,Credit Card
+1021,2024-03-15,March,Q1,2024,West,Karnataka,Mysore,Raj Kumar,Electronics,Laptop,1,45000.0,8.0,41400.0,30000.0,30000.0,11400.0,27.54,Corporate,Credit Card
+1022,2024-03-18,March,Q1,2024,North,Punjab,Amritsar,Priya Singh,Clothing,Shirt,25,700.0,10.0,15750.0,300.0,7500.0,8250.0,52.38,Retail,Debit Card
+1023,2024-03-22,March,Q1,2024,South,Maharashtra,Nagpur,Arjun Verma,Home Appliances,Oven,4,15000.0,12.0,52800.0,8500.0,34000.0,18800.0,35.61,Retail,Cash
+1024,2024-03-25,March,Q1,2024,East,West Bengal,Darjeeling,Anjali Nair,Furniture,Wardrobe,2,25000.0,0.0,50000.0,14000.0,28000.0,22000.0,44.0,Retail,Bank Transfer
+1025,2024-04-02,April,Q2,2024,West,Rajasthan,Udaipur,Vikram Patel,Electronics,Drone,3,60000.0,20.0,144000.0,35000.0,105000.0,39000.0,27.08,Corporate,Credit Card
+1026,2024-04-05,April,Q2,2024,North,Haryana,Faridabad,Raj Kumar,Clothing,Trousers,18,750.0,5.0,12825.0,350.0,6300.0,6525.0,50.78,Retail,Debit Card
+1027,2024-04-08,April,Q2,2024,South,Tamil Nadu,Coimbatore,Priya Singh,Home Appliances,Air Purifier,6,12000.0,10.0,64800.0,7000.0,42000.0,22800.0,35.19,Retail,Credit Card
+1028,2024-04-12,April,Q2,2024,East,Odisha,Cuttack,Arjun Verma,Furniture,Book Shelf,5,3500.0,15.0,14875.0,1800.0,9000.0,5875.0,39.53,Retail,Cash
+1029,2024-04-15,April,Q2,2024,West,Gujarat,Surat,Anjali Nair,Electronics,Monitor,7,18000.0,10.0,113400.0,10000.0,70000.0,43400.0,38.24,Corporate,Credit Card
+1030,2024-04-18,April,Q2,2024,North,Delhi,Noida,Vikram Patel,Clothing,Dress,22,900.0,12.0,17424.0,400.0,8800.0,8624.0,49.52,Retail,Debit Card
+1031,2024-04-22,April,Q2,2024,South,Telangana,Secunderabad,Raj Kumar,Home Appliances,Dishwasher,1,28000.0,15.0,23800.0,16000.0,16000.0,7800.0,32.77,Retail,Bank Transfer
+1032,2024-04-25,April,Q2,2024,East,Jharkhand,Jamshedpur,Priya Singh,Furniture,Cabinet,8,4500.0,8.0,33120.0,2200.0,17600.0,15520.0,46.86,Retail,Credit Card
+1033,2024-05-02,May,Q2,2024,West,Goa,Margao,Arjun Verma,Electronics,External Hard Drive,15,3000.0,5.0,42750.0,1500.0,22500.0,20250.0,47.41,Retail,Credit Card
+1034,2024-05-05,May,Q2,2024,North,Uttarakhand,Nainital,Anjali Nair,Clothing,Blazer,10,2500.0,15.0,21250.0,1200.0,12000.0,9250.0,43.53,Retail,Cash
+1035,2024-05-08,May,Q2,2024,South,Andhra Pradesh,Vijayawada,Vikram Patel,Home Appliances,Heater,8,5000.0,10.0,36000.0,3000.0,24000.0,12000.0,33.33,Retail,Debit Card
+1036,2024-05-12,May,Q2,2024,East,Assam,Dibrugarh,Raj Kumar,Furniture,Desk,6,6000.0,0.0,36000.0,3500.0,21000.0,15000.0,41.67,Retail,Bank Transfer
+1037,2024-05-15,May,Q2,2024,West,Maharashtra,Aurangabad,Priya Singh,Electronics,Printer,4,15000.0,8.0,55200.0,9000.0,36000.0,19200.0,34.78,Corporate,Credit Card
+1038,2024-05-18,May,Q2,2024,North,Himachal,Kullu,Arjun Verma,Clothing,Jacket,16,1800.0,10.0,25920.0,800.0,12800.0,13120.0,50.62,Retail,Debit Card
+1039,2024-05-22,May,Q2,2024,South,Karnataka,Mysore,Anjali Nair,Home Appliances,Exhaust Fan,10,2000.0,5.0,19000.0,1100.0,11000.0,8000.0,42.11,Retail,Cash
+1040,2024-05-25,May,Q2,2024,East,West Bengal,Siliguri,Vikram Patel,Furniture,Bookcase,4,5500.0,12.0,19360.0,3000.0,12000.0,7360.0,38.02,Retail,Bank Transfer
+1041,2024-06-02,June,Q2,2024,West,Rajasthan,Jodhpur,Raj Kumar,Electronics,Gaming Console,2,35000.0,10.0,63000.0,20000.0,40000.0,23000.0,36.51,Corporate,Credit Card
+1042,2024-06-05,June,Q2,2024,North,Uttar Pradesh,Kanpur,Priya Singh,Clothing,Coat,14,2200.0,15.0,26180.0,1000.0,14000.0,12180.0,46.56,Retail,Debit Card
+1043,2024-06-08,June,Q2,2024,South,Tamil Nadu,Salem,Arjun Verma,Home Appliances,Water Heater,3,8000.0,8.0,22080.0,4500.0,13500.0,8580.0,38.87,Retail,Bank Transfer
+1044,2024-06-12,June,Q2,2024,East,Bihar,Muzaffarpur,Anjali Nair,Furniture,Filing Cabinet,7,3000.0,0.0,21000.0,1500.0,10500.0,10500.0,50.0,Retail,Credit Card
+1045,2024-06-15,June,Q2,2024,West,Gujarat,Vadodara,Vikram Patel,Electronics,Router,9,4000.0,12.0,31680.0,2000.0,18000.0,13680.0,43.23,Retail,Cash
+1046,2024-06-18,June,Q2,2024,North,Punjab,Ludhiana,Raj Kumar,Clothing,Shawl,20,400.0,5.0,7600.0,150.0,3000.0,4600.0,60.53,Retail,Debit Card
+1047,2024-06-22,June,Q2,2024,South,Telangana,Warangal,Priya Singh,Home Appliances,Cooler,6,3500.0,10.0,18900.0,2000.0,12000.0,6900.0,36.51,Retail,Bank Transfer
+1048,2024-06-25,June,Q2,2024,East,Odisha,Sambalpur,Arjun Verma,Furniture,Curtain Rod,12,800.0,8.0,8832.0,400.0,4800.0,4032.0,45.65,Retail,Credit Card
+1049,2024-07-02,July,Q3,2024,West,Goa,Vasco,Anjali Nair,Electronics,Bluetooth Speaker,20,2000.0,10.0,36000.0,1000.0,20000.0,16000.0,44.44,Retail,Credit Card
+1050,2024-07-05,July,Q3,2024,North,Haryana,Hisar,Vikram Patel,Clothing,Sweater,18,1200.0,12.0,19008.0,500.0,9000.0,10008.0,52.66,Retail,Debit Card
+1051,2024-07-08,July,Q3,2024,South,Maharashtra,Kolhapur,Raj Kumar,Home Appliances,Humidifier,4,6000.0,5.0,22800.0,3500.0,14000.0,8800.0,38.6,Retail,Cash
+1052,2024-07-12,July,Q3,2024,East,West Bengal,Asansol,Priya Singh,Furniture,Lamp,25,1000.0,15.0,21250.0,500.0,12500.0,8750.0,41.18,Retail,Bank Transfer
+1053,2024-07-15,July,Q3,2024,West,Rajasthan,Bikaner,Arjun Verma,Electronics,USB Hub,16,1500.0,8.0,22080.0,750.0,12000.0,10080.0,45.65,Retail,Credit Card
+1054,2024-07-18,July,Q3,2024,North,Delhi,Dwarka,Anjali Nair,Clothing,Scarf,30,300.0,10.0,8100.0,100.0,3000.0,5100.0,62.96,Retail,Debit Card
+1055,2024-07-22,July,Q3,2024,South,Karnataka,Belgaum,Vikram Patel,Home Appliances,Ceiling Fan,8,2500.0,0.0,20000.0,1500.0,12000.0,8000.0,40.0,Retail,Cash
+1056,2024-07-25,July,Q3,2024,East,Jharkhand,Dhanbad,Raj Kumar,Furniture,Mirror,10,2000.0,10.0,18000.0,1000.0,10000.0,8000.0,44.44,Retail,Bank Transfer
+1057,2024-08-02,August,Q3,2024,West,Gujarat,Rajkot,Priya Singh,Electronics,Graphics Card,3,32000.0,15.0,81600.0,18000.0,54000.0,27600.0,33.82,Corporate,Credit Card
+1058,2024-08-05,August,Q3,2024,North,Himachal,Mandi,Arjun Verma,Clothing,Scarf Set,15,450.0,12.0,5940.0,200.0,3000.0,2940.0,49.49,Retail,Debit Card
+1059,2024-08-08,August,Q3,2024,South,Tamil Nadu,Madurai,Anjali Nair,Home Appliances,Night Lamp,12,1200.0,8.0,13248.0,600.0,7200.0,6048.0,45.65,Retail,Cash
+1060,2024-08-12,August,Q3,2024,East,Assam,Silchar,Vikram Patel,Furniture,Photo Frame,30,500.0,10.0,13500.0,200.0,6000.0,7500.0,55.56,Retail,Bank Transfer
+1061,2024-08-15,August,Q3,2024,West,Goa,Pernem,Raj Kumar,Electronics,SSD,5,8000.0,10.0,36000.0,4500.0,22500.0,13500.0,37.5,Retail,Credit Card
+1062,2024-08-18,August,Q3,2024,North,Uttar Pradesh,Varanasi,Priya Singh,Clothing,Dupatta,22,350.0,5.0,7315.0,150.0,3300.0,4015.0,54.88,Retail,Debit Card
+1063,2024-08-22,August,Q3,2024,South,Andhra Pradesh,Tirupati,Arjun Verma,Home Appliances,Desk Lamp,9,1500.0,10.0,12150.0,800.0,7200.0,4950.0,40.74,Retail,Cash
+1064,2024-08-25,August,Q3,2024,East,Bihar,Gaya,Anjali Nair,Furniture,Stool,20,1500.0,15.0,25500.0,800.0,16000.0,9500.0,37.25,Retail,Bank Transfer
+1065,2024-09-02,September,Q3,2024,West,Karnataka,Belgaum,Vikram Patel,Electronics,Memory Card,18,2000.0,12.0,31680.0,900.0,16200.0,15480.0,48.92,Retail,Credit Card
+1066,2024-09-05,September,Q3,2024,North,Punjab,Bathinda,Raj Kumar,Clothing,Stole,25,600.0,8.0,13800.0,250.0,6250.0,7550.0,54.71,Retail,Debit Card
+1067,2024-09-08,September,Q3,2024,South,Telangana,Nalgonda,Priya Singh,Home Appliances,Table Lamp,14,1800.0,5.0,23940.0,1000.0,14000.0,9940.0,41.52,Retail,Cash
+1068,2024-09-12,September,Q3,2024,East,Odisha,Balasore,Arjun Verma,Furniture,Rocking Chair,3,8000.0,10.0,21600.0,4500.0,13500.0,8100.0,37.5,Retail,Bank Transfer
+1069,2024-09-15,September,Q3,2024,West,Maharashtra,Nashik,Anjali Nair,Electronics,Keyboard,12,2500.0,8.0,27600.0,1500.0,18000.0,9600.0,34.78,Retail,Credit Card
+1070,2024-09-18,September,Q3,2024,North,Haryana,Rohtak,Vikram Patel,Clothing,Odhni,18,500.0,10.0,8100.0,200.0,3600.0,4500.0,55.56,Retail,Debit Card
+1071,2024-09-22,September,Q3,2024,South,Maharashtra,Amravati,Raj Kumar,Home Appliances,String Lights,16,800.0,12.0,11264.0,400.0,6400.0,4864.0,43.24,Retail,Cash
+1072,2024-09-25,September,Q3,2024,East,West Bengal,Burdwan,Priya Singh,Furniture,Coat Rack,10,1200.0,0.0,12000.0,600.0,6000.0,6000.0,50.0,Retail,Bank Transfer
+1073,2024-10-02,October,Q4,2024,West,Rajasthan,Kota,Arjun Verma,Electronics,Mouse,24,1000.0,10.0,21600.0,500.0,12000.0,9600.0,44.44,Retail,Credit Card
+1074,2024-10-05,October,Q4,2024,North,Delhi,Gurugram,Anjali Nair,Clothing,Vest,28,400.0,5.0,10640.0,150.0,4200.0,6440.0,60.53,Retail,Debit Card
+1075,2024-10-08,October,Q4,2024,South,Karnataka,Hubballi,Vikram Patel,Home Appliances,Wall Mounted Light,10,1500.0,8.0,13800.0,800.0,8000.0,5800.0,42.03,Retail,Cash
+1076,2024-10-12,October,Q4,2024,East,Jharkhand,Giridih,Raj Kumar,Furniture,Bean Bag,8,2500.0,15.0,17000.0,1300.0,10400.0,6600.0,38.82,Retail,Bank Transfer
+1077,2024-10-15,October,Q4,2024,West,Gujarat,Jamnagar,Priya Singh,Electronics,Webcam,14,3500.0,10.0,44100.0,1900.0,26600.0,17500.0,39.68,Retail,Credit Card
+1078,2024-10-18,October,Q4,2024,North,Himachal,Solan,Arjun Verma,Clothing,Cap,35,200.0,8.0,6440.0,80.0,2800.0,3640.0,56.52,Retail,Debit Card
+1079,2024-10-22,October,Q4,2024,South,Tamil Nadu,Tiruvannamalai,Anjali Nair,Home Appliances,LED String,12,600.0,5.0,6840.0,300.0,3600.0,3240.0,47.37,Retail,Cash
+1080,2024-10-25,October,Q4,2024,East,Assam,Nagaon,Vikram Patel,Furniture,Storage Box,22,1200.0,12.0,23232.0,600.0,13200.0,10032.0,43.18,Retail,Bank Transfer
+1081,2024-11-02,November,Q4,2024,West,Goa,North Goa,Raj Kumar,Electronics,Surge Protector,20,1500.0,10.0,27000.0,800.0,16000.0,11000.0,40.74,Retail,Credit Card
+1082,2024-11-05,November,Q4,2024,North,Uttar Pradesh,Meerut,Priya Singh,Clothing,Hat,32,350.0,10.0,10080.0,150.0,4800.0,5280.0,52.38,Retail,Debit Card
+1083,2024-11-08,November,Q4,2024,South,Andhra Pradesh,Kakinada,Arjun Verma,Home Appliances,Dimmable Light,18,2000.0,8.0,33120.0,1100.0,19800.0,13320.0,40.22,Retail,Cash
+1084,2024-11-12,November,Q4,2024,East,West Bengal,Hooghly,Anjali Nair,Furniture,Trunk,5,4000.0,10.0,18000.0,2200.0,11000.0,7000.0,38.89,Retail,Bank Transfer
+1085,2024-11-15,November,Q4,2024,West,Rajasthan,Pali,Vikram Patel,Electronics,Cooling Pad,16,2200.0,12.0,30976.0,1200.0,19200.0,11776.0,38.02,Retail,Credit Card
+1086,2024-11-18,November,Q4,2024,North,Punjab,Moga,Raj Kumar,Clothing,Bonnet,40,250.0,8.0,9200.0,100.0,4000.0,5200.0,56.52,Retail,Debit Card
+1087,2024-11-22,November,Q4,2024,South,Maharashtra,Latur,Priya Singh,Home Appliances,Floor Lamp,7,3000.0,15.0,17850.0,1500.0,10500.0,7350.0,41.18,Retail,Cash
+1088,2024-11-25,November,Q4,2024,East,Bihar,Nawada,Arjun Verma,Furniture,Cushion,35,800.0,10.0,25200.0,400.0,14000.0,11200.0,44.44,Retail,Bank Transfer
+1089,2024-12-02,December,Q4,2024,West,Maharashtra,Sindhudurg,Anjali Nair,Electronics,Cable Organizer,30,500.0,5.0,14250.0,250.0,7500.0,6750.0,47.37,Retail,Credit Card
+1090,2024-12-05,December,Q4,2024,North,Haryana,Jhajjar,Vikram Patel,Clothing,Gloves,45,300.0,12.0,11880.0,120.0,5400.0,6480.0,54.55,Retail,Debit Card
+1091,2024-12-08,December,Q4,2024,South,Telangana,Karimnagar,Raj Kumar,Home Appliances,Pendant Light,11,2500.0,8.0,25300.0,1300.0,14300.0,11000.0,43.48,Retail,Cash
+1092,2024-12-12,December,Q4,2024,East,Odisha,Bolangir,Priya Singh,Furniture,Organizer,28,600.0,10.0,15120.0,300.0,8400.0,6720.0,44.44,Retail,Bank Transfer
+1093,2024-12-15,December,Q4,2024,West,Gujarat,Bharuch,Arjun Verma,Electronics,Case,22,1800.0,15.0,33660.0,900.0,19800.0,13860.0,41.19,Retail,Credit Card
+1094,2024-12-18,December,Q4,2024,North,Delhi,East Delhi,Anjali Nair,Clothing,Socks Pack,50,150.0,5.0,7125.0,60.0,3000.0,4125.0,57.86,Retail,Debit Card
+1095,2024-12-22,December,Q4,2024,South,Karnataka,Chitradurga,Vikram Patel,Home Appliances,Spot Light,9,2000.0,12.0,15840.0,1000.0,9000.0,6840.0,43.18,Retail,Cash
+1096,2024-12-25,December,Q4,2024,East,Jharkhand,Koderma,Raj Kumar,Furniture,Wall Shelf,15,1500.0,0.0,22500.0,800.0,12000.0,10500.0,46.67,Retail,Bank Transfer
